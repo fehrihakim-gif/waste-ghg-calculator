@@ -1,0 +1,5 @@
+name,source,year,waste_burned_t,food,garden,paper,wood,textiles,nappies,rubber_leather,plastics,metal,glass,other
+Example City A,household,2024,52000,48,6,9,2,3,4,1,13,3,3,8
+Example City A,dumpsite,2024,31000,48,6,9,2,3,4,1,13,3,3,8
+Example City B,household,2024,18500,55,8,7,2,2,3,1,11,2,2,7
+Example City B,dumpsite,2024,9200,55,8,7,2,2,3,1,11,2,2,7
