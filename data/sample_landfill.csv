@@ -1,0 +1,26 @@
+site,year,waste_t,site_type,climate_zone,recovered_ch4_t,food,garden,paper,wood,textiles,nappies,rubber_leather,plastics,metal,glass,other
+Example Dumpsite A,2010,120000,unmanaged_deep,tropical_wet,,48,6,9,2,3,4,1,13,3,3,8
+Example Dumpsite A,2011,123600,unmanaged_deep,tropical_wet,,48,6,9,2,3,4,1,13,3,3,8
+Example Dumpsite A,2012,127300,unmanaged_deep,tropical_wet,,48,6,9,2,3,4,1,13,3,3,8
+Example Dumpsite A,2013,131100,unmanaged_deep,tropical_wet,,48,6,9,2,3,4,1,13,3,3,8
+Example Dumpsite A,2014,135100,unmanaged_deep,tropical_wet,,48,6,9,2,3,4,1,13,3,3,8
+Example Dumpsite A,2015,139100,unmanaged_deep,tropical_wet,,48,6,9,2,3,4,1,13,3,3,8
+Example Dumpsite A,2016,143300,unmanaged_deep,tropical_wet,,48,6,9,2,3,4,1,13,3,3,8
+Example Dumpsite A,2017,147600,unmanaged_deep,tropical_wet,,48,6,9,2,3,4,1,13,3,3,8
+Example Dumpsite A,2018,152000,unmanaged_deep,tropical_wet,,48,6,9,2,3,4,1,13,3,3,8
+Example Dumpsite A,2019,156600,unmanaged_deep,tropical_wet,,48,6,9,2,3,4,1,13,3,3,8
+Example Dumpsite A,2020,161300,unmanaged_deep,tropical_wet,,48,6,9,2,3,4,1,13,3,3,8
+Example Dumpsite A,2021,166100,unmanaged_deep,tropical_wet,,48,6,9,2,3,4,1,13,3,3,8
+Example Dumpsite A,2022,171100,unmanaged_deep,tropical_wet,,48,6,9,2,3,4,1,13,3,3,8
+Example Dumpsite A,2023,176200,unmanaged_deep,tropical_wet,,48,6,9,2,3,4,1,13,3,3,8
+Example Dumpsite A,2024,181500,unmanaged_deep,tropical_wet,,48,6,9,2,3,4,1,13,3,3,8
+Example Landfill B,2015,60000,managed_anaerobic,tropical_dry,,55,8,7,2,2,3,1,11,2,2,7
+Example Landfill B,2016,62400,managed_anaerobic,tropical_dry,,55,8,7,2,2,3,1,11,2,2,7
+Example Landfill B,2017,64900,managed_anaerobic,tropical_dry,,55,8,7,2,2,3,1,11,2,2,7
+Example Landfill B,2018,67500,managed_anaerobic,tropical_dry,,55,8,7,2,2,3,1,11,2,2,7
+Example Landfill B,2019,70200,managed_anaerobic,tropical_dry,,55,8,7,2,2,3,1,11,2,2,7
+Example Landfill B,2020,73000,managed_anaerobic,tropical_dry,,55,8,7,2,2,3,1,11,2,2,7
+Example Landfill B,2021,75900,managed_anaerobic,tropical_dry,500,55,8,7,2,2,3,1,11,2,2,7
+Example Landfill B,2022,79000,managed_anaerobic,tropical_dry,500,55,8,7,2,2,3,1,11,2,2,7
+Example Landfill B,2023,82100,managed_anaerobic,tropical_dry,500,55,8,7,2,2,3,1,11,2,2,7
+Example Landfill B,2024,85400,managed_anaerobic,tropical_dry,500,55,8,7,2,2,3,1,11,2,2,7
